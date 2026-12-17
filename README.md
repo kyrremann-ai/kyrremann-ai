@@ -5,10 +5,10 @@ ML engineer and founder in Oslo. I build multi-agent systems and applied AI for 
 ## What I'm working on
 
 - **Agent OS**: multi-client, multi-agent orchestration platform for Nordic markets, with multi-LLM routing across providers.
-- **Endringsvakt**: AI agent for construction change notices.
-- **Havbruk**: reporting and analytics for Norwegian aquaculture, built on open data.
-- **Bioprocess ML**: soft sensors for microalgae and bioprocess monitoring (Viking Sea / Carbon Reduction).
-- **Meeting Scribe**: meeting transcription service built on recall.ai.
+- **[Endringsvakt](https://vikingsea.no/endringsvakt/)**: AI agent that drafts construction change notices. 80-second demo.
+- **[Havbruk Signal](https://vikingsea.no/havbruk/)**: reporting and analytics for Norwegian aquaculture, starting with sea lice monitoring.
+- **[Anskaffelsesradar](https://vikingsea.no/radar/)**: risk ranking of public contracts (demo on fictional data).
+- **[Bioprocess ML](https://vikingsea.no)**: soft sensors for microalgae and bioprocess monitoring (Viking Sea / Carbon Reduction).
 
 ## Stack
 
