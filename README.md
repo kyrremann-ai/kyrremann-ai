@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Kyrre 👋
 
-<!--
-**kyrremann-ai/kyrremann-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer and founder in Oslo. I build multi-agent systems and applied AI for Norwegian industry.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Agent OS**: multi-client, multi-agent orchestration platform for Nordic markets, with multi-LLM routing across providers.
+- **Endringsvakt**: AI agent for construction change notices.
+- **Havbruk**: reporting and analytics for Norwegian aquaculture, built on open data.
+- **Bioprocess ML**: soft sensors for microalgae and bioprocess monitoring (Viking Sea / Carbon Reduction).
+- **Meeting Scribe**: meeting transcription service built on recall.ai.
+
+## Stack
+
+Python · TypeScript/Node · Google Cloud (Vertex AI) · Hetzner · OpenRouter · Netlify
+
+## Background
+
+Professional degree in Applied Machine Learning (Noroff Fagskole, 2026). 15+ years across e-commerce, product development and international business development.
+
+## Contact
+
+kyrre@vikingsea.no · [vikingsea.no](https://vikingsea.no)
